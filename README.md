@@ -6,8 +6,8 @@ A simple bash script to compile and run Java programs that use IBM CPLEX optimiz
 
 - **Java Development Kit (JDK)**: Make sure you have Java installed and `javac` and `java` are available in your PATH.
 - **IBM CPLEX Studio Community Edition**: Download and install from [IBM Academic Initiative](https://www.ibm.com/academic/home). The script expects CPLEX to be installed at:
-  - JAR file: `/Users/Inz_mac/Applications/CPLEX_Studio_Community2212/cplex/lib/cplex.jar`
-  - Native libraries: `/Users/Inz_mac/Applications/CPLEX_Studio_Community2212/cplex/bin/arm64_osx`
+  - JAR file: `/Users/<user_name>/Applications/CPLEX_Studio_Community2212/cplex/lib/cplex.jar`
+  - Native libraries: `/Users/<user_name>/Applications/CPLEX_Studio_Community2212/cplex/bin/arm64_osx`
 - You have to set the Path
     - CPLEX_JAR (line 15)
     ```bash
